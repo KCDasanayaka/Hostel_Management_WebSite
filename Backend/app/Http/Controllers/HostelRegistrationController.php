@@ -22,7 +22,7 @@ class HostelRegistrationController extends Controller
             'department' => 'required|string|max:255',
             'phone_number' => 'required|string|max:20',
             'nic_number' => 'required|string|max:20',
-            'image' => 'nullable|image|max:1024', // Validate image file
+            'image' => 'nullable|image|mimes:jpg,jpeg,png,gif,webp|max:1024', // Validate image file
         ]);
 
         if ($validator->fails()) {
